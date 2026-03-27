@@ -1,0 +1,16 @@
+\\Mac\Home\Desktop\Программирование\Алгоритмизация\pr15_Laptev\bin\Debug\net8.0-windows\pr15_Laptev.exe
+\\Mac\Home\Desktop\Программирование\Алгоритмизация\pr15_Laptev\bin\Debug\net8.0-windows\pr15_Laptev.deps.json
+\\Mac\Home\Desktop\Программирование\Алгоритмизация\pr15_Laptev\bin\Debug\net8.0-windows\pr15_Laptev.runtimeconfig.json
+\\Mac\Home\Desktop\Программирование\Алгоритмизация\pr15_Laptev\bin\Debug\net8.0-windows\pr15_Laptev.dll
+\\Mac\Home\Desktop\Программирование\Алгоритмизация\pr15_Laptev\bin\Debug\net8.0-windows\pr15_Laptev.pdb
+\\Mac\Home\Desktop\Программирование\Алгоритмизация\pr15_Laptev\obj\Debug\net8.0-windows\pr15_Laptev.Form1.resources
+\\Mac\Home\Desktop\Программирование\Алгоритмизация\pr15_Laptev\obj\Debug\net8.0-windows\pr15_Laptev.csproj.GenerateResource.cache
+\\Mac\Home\Desktop\Программирование\Алгоритмизация\pr15_Laptev\obj\Debug\net8.0-windows\pr15_Laptev.GeneratedMSBuildEditorConfig.editorconfig
+\\Mac\Home\Desktop\Программирование\Алгоритмизация\pr15_Laptev\obj\Debug\net8.0-windows\pr15_Laptev.AssemblyInfoInputs.cache
+\\Mac\Home\Desktop\Программирование\Алгоритмизация\pr15_Laptev\obj\Debug\net8.0-windows\pr15_Laptev.AssemblyInfo.cs
+\\Mac\Home\Desktop\Программирование\Алгоритмизация\pr15_Laptev\obj\Debug\net8.0-windows\pr15_Laptev.csproj.CoreCompileInputs.cache
+\\Mac\Home\Desktop\Программирование\Алгоритмизация\pr15_Laptev\obj\Debug\net8.0-windows\pr15_Laptev.dll
+\\Mac\Home\Desktop\Программирование\Алгоритмизация\pr15_Laptev\obj\Debug\net8.0-windows\refint\pr15_Laptev.dll
+\\Mac\Home\Desktop\Программирование\Алгоритмизация\pr15_Laptev\obj\Debug\net8.0-windows\pr15_Laptev.pdb
+\\Mac\Home\Desktop\Программирование\Алгоритмизация\pr15_Laptev\obj\Debug\net8.0-windows\pr15_Laptev.genruntimeconfig.cache
+\\Mac\Home\Desktop\Программирование\Алгоритмизация\pr15_Laptev\obj\Debug\net8.0-windows\ref\pr15_Laptev.dll
